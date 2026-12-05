@@ -3,12 +3,29 @@
 
 Items: {
 	Dude: {
-		DisplayName: "Dude"
+		DisplayName: Dude
 		Tooltip:
 			'''
 			Template of an item
 			Replacing this tooltip is duty 
 			It's snowing on Mt.Fuji
 			'''
+	}
+}
+
+NPCs: {
+	DudeNPC: {
+		DisplayName: My Dude
+
+		TownNPCMood: {
+			Princess_LovesNPC: Eu gosto de {NPCName}.
+			LikeNPC_Princess: Eu gosto de {NPCName}.
+			HateCrowded: Odeio este lugar, está muito cheio.
+			DislikeCrowded: Não gosto deste lugar, está muito cheio.
+			LoveSpace: Eu adoro este lugar, tem tanto espaço.
+			FarFromHome: Estou muito longe de casa.
+			NoHome: Odeio não ter uma casa.
+			Content: Estou contente.
+		}
 	}
 }
